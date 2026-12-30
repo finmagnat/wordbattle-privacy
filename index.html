@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="ru">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <title>Privacy Policy – WordBattle</title>
@@ -56,44 +56,83 @@
             padding: 14px 16px;
             margin: 16px 0 0;
         }
+
+        .language-switcher {
+            display: flex;
+            justify-content: flex-end;
+            gap: 4px;
+            margin-bottom: 24px;
+        }
+        .language-switcher[hidden], section[hidden], hr[hidden] {
+            display: none;
+        }
+        .language-switcher button {
+            font: inherit;
+            font-size: 14px;
+            line-height: 1.4;
+            padding: 10px 14px;
+            border: 1px solid #ddd;
+            border-radius: 6px;
+            background: #fff;
+            color: #222;
+            cursor: pointer;
+        }
+        .language-switcher button[aria-pressed="true"] {
+            background: #1565c0;
+            border-color: #1565c0;
+            color: #fff;
+        }
+        .language-switcher button:focus-visible {
+            outline: 2px solid #1565c0;
+            outline-offset: 2px;
+        }
+        @media (max-width: 480px) {
+            .container { padding: 24px 16px; }
+        }
     </style>
 </head>
 <body>
 <div class="container">
 
-<section lang="ru">
-<h1>Политика конфиденциальности — WordBattle</h1>
-<p class="lang">Language: Russian (ru) · Обновлено: 30 декабря 2026 г.</p>
+<nav class="language-switcher" aria-label="Language" hidden>
+    <button type="button" data-language="en" lang="en" aria-label="English" aria-pressed="true">EN</button>
+    <button type="button" data-language="uk" lang="uk" aria-label="Українська" aria-pressed="false">UA</button>
+    <button type="button" data-language="ru" lang="ru" aria-label="Русский" aria-pressed="false">RU</button>
+</nav>
 
-<h2>1. Кто обрабатывает данные</h2>
-<p>Настоящая политика относится к игре <strong>WordBattle: Game of Words</strong> (Android, com.finmagnat.wordlet). За обработку данных игры отвечает разработчик semantica, контактные сведения которого указаны в <a href="https://play.google.com/store/apps/details?id=com.finmagnat.wordlet" target="_blank" rel="noopener noreferrer">Google Play</a>. Связаться с разработчиком можно по адресу <a href="mailto:semantica.dev@gmail.com" target="_blank" rel="noopener noreferrer">semantica.dev@gmail.com</a>.</p>
+<section lang="en">
+<h1>Privacy Policy — WordBattle</h1>
+<p class="lang">Language: English (en) · Updated: December 30, 2026</p>
 
-<h2>2. Какие данные мы обрабатываем и зачем</h2>
+<h2>1. Who processes data</h2>
+<p>This policy applies to <strong>WordBattle: Game of Words</strong> (Android, com.finmagnat.wordlet). The developer responsible for the game's data processing is semantica, whose contact details are listed on <a href="https://play.google.com/store/apps/details?id=com.finmagnat.wordlet" target="_blank" rel="noopener noreferrer">Google Play</a>. You can contact the developer at <a href="mailto:semantica.dev@gmail.com" target="_blank" rel="noopener noreferrer">semantica.dev@gmail.com</a>.</p>
+
+<h2>2. What data we process and why</h2>
 <ul>
-    <li><strong>Игровой профиль и прогресс.</strong> При запуске игра автоматически создаёт или восстанавливает профиль в Microsoft PlayFab с помощью идентификатора устройства. Для работы игры используются идентификаторы профиля, отображаемое имя, сведения о входах, инвентарь, награды и данные игрового прогресса. Пароль и адрес электронной почты для обычного входа не требуются.</li>
-    <li><strong>Технические данные.</strong> Сервисы игры могут получать IP-адрес, приблизительное местоположение на его основе, сведения об устройстве, ОС, версии игры, событиях и ошибках для обеспечения работы, безопасности и диагностики.</li>
-    <li><strong>Аналитика.</strong> GameAnalytics получает идентификаторы игрока и сессии (в том числе игровой идентификатор), сведения о запуске, навигации, игровом процессе, бустерах, магазине, рекламе и ошибках. Это помогает оценивать стабильность и улучшать игру.</li>
-    <li><strong>Предложения слов и обращения.</strong> При отправке предложений для словаря обрабатываются слово, язык и причина обращения; при обращении в поддержку — сообщённые пользователем сведения, включая адрес электронной почты и игровой идентификатор, если он предоставлен.</li>
-    <li><strong>Покупки.</strong> Google Play обрабатывает оплату. Игра и её сервер получают данные о товаре, транзакции, цене, валюте и токене покупки для проверки платежа, выдачи товаров и предотвращения повторных начислений. Данные банковских карт игра не получает.</li>
+    <li><strong>Game profile and progress.</strong> When launched, the game automatically creates or restores a profile in Microsoft PlayFab using a device identifier. Profile identifiers, display name, login information, inventory, rewards and game progress data are used to operate the game. No password or email address is required for ordinary sign-in.</li>
+    <li><strong>Technical data.</strong> Game services may receive IP addresses, approximate location derived from them, device and operating system information, game version, events and errors for operation, security and diagnostics.</li>
+    <li><strong>Analytics.</strong> GameAnalytics receives player and session identifiers (including the game profile identifier), launch, navigation, gameplay, booster, shop, advertising and error events to assess stability and improve the game.</li>
+    <li><strong>Word suggestions and support.</strong> When you submit a dictionary suggestion, we process the word, language and reason. When you contact support, we process information you provide, including your email address and game profile identifier if supplied.</li>
+    <li><strong>Purchases.</strong> Google Play processes payments. The game and its server receive product, transaction, price, currency and purchase-token information to verify payments, deliver items and prevent duplicate grants. The game does not receive bank card details.</li>
 </ul>
 
-<h2>3. Реклама</h2>
-<p>Игра использует Google AdMob для вознаграждаемой и межстраничной рекламы. Доступность форматов зависит от настроек игры. Рекламный SDK может обрабатывать рекламный и другие идентификаторы устройства, IP-адрес, приблизительное местоположение, действия пользователя и диагностические данные для показа рекламы, измерения её эффективности и предотвращения недействительного трафика. Реклама может быть персонализированной или неперсонализированной в зависимости от применимых правил и выбора пользователя.</p>
-<p>Если в вашем регионе требуется согласие, оно должно быть получено до соответствующей рекламной обработки. Если в игре доступна форма настроек конфиденциальности рекламы, вы можете изменить в ней свой выбор. В настройках Android также можно управлять рекламным идентификатором; это не обязательно прекращает всю обработку данных рекламным сервисом.</p>
-<p>Подробнее: <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">Google AdMob</a>.</p>
+<h2>3. Advertising</h2>
+<p>The game uses Google AdMob for rewarded and interstitial advertising. The availability of each format depends on game settings. The advertising SDK may process advertising and other device identifiers, IP addresses, approximate location, user interactions and diagnostic data to deliver ads, measure their effectiveness and prevent invalid traffic. Ads may be personalized or non-personalized depending on applicable rules and user choices.</p>
+<p>Where consent is required in your region, it must be obtained before the relevant advertising-related data processing. If an advertising privacy options form is available in the game, you can change your choices there. You can also manage your advertising identifier in Android settings; this does not necessarily stop all processing by the advertising service.</p>
+<p>Learn more: <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">Google AdMob</a>.</p>
 
-<h2>4. Получатели данных и основания обработки</h2>
-<p>Для работы игры данные передаются поставщикам услуг: Microsoft PlayFab (игровой профиль и сервер), GameAnalytics (аналитика), Google AdMob (реклама) и Google Play (покупки и проверка транзакций). Данные могут обрабатываться за пределами страны пользователя в соответствии с применимыми требованиями к международной передаче данных. Политики поставщиков: <a href="https://privacy.microsoft.com/privacystatement" target="_blank" rel="noopener noreferrer">Microsoft</a>, <a href="https://www.gameanalytics.com/trust/privacy-faq" target="_blank" rel="noopener noreferrer">GameAnalytics</a>, <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google</a>.</p>
-<p>В зависимости от применимого законодательства мы обрабатываем данные для предоставления игры и покупок, обеспечения безопасности и улучшения работы игры, исполнения юридических обязанностей, а также на основании согласия, если оно требуется. Предоставление согласия на рекламу не является условием доступа к основному игровому процессу.</p>
+<h2>4. Data recipients and grounds for processing</h2>
+<p>Data is shared with service providers to operate the game: Microsoft PlayFab (game profile and server), GameAnalytics (analytics), Google AdMob (advertising), and Google Play (purchases and transaction verification). Data may be processed outside your country, subject to applicable international data transfer requirements. Provider policies: <a href="https://privacy.microsoft.com/privacystatement" target="_blank" rel="noopener noreferrer">Microsoft</a>, <a href="https://www.gameanalytics.com/trust/privacy-faq" target="_blank" rel="noopener noreferrer">GameAnalytics</a>, <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google</a>.</p>
+<p>Depending on applicable law, we process data to provide the game and purchases, maintain security and improve the game, meet legal obligations, and on the basis of consent where required. Consent to advertising is not a condition of access to core gameplay.</p>
 
-<h2>5. Хранение и удаление данных</h2>
-<p>Данные профиля сохраняются, пока они необходимы для работы профиля, сохранения прогресса и исполнения связанных обязательств. Сведения о покупках и безопасности могут сохраняться дольше, если это необходимо для исполнения закона, разрешения споров или предотвращения мошенничества. Технические журналы и аналитика хранятся в пределах сроков соответствующих сервисов и необходимости их использования.</p>
-<p class="note"><strong>Как запросить удаление игрового профиля и связанных данных:</strong> отправьте письмо на <a href="mailto:semantica.dev@gmail.com?subject=WordBattle%20%E2%80%94%20%D1%83%D0%B4%D0%B0%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5%20%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85">semantica.dev@gmail.com</a> с темой «WordBattle — удаление данных». Укажите игровой идентификатор (Cloud ID), если он вам известен. Мы можем запросить дополнительные сведения для подтверждения, что профиль принадлежит вам. Не отправляйте пароли и банковские реквизиты.</p>
-<p>Запрос обрабатывается разработчиком после проверки принадлежности профиля. При удалении вы можете потерять прогресс, инвентарь и неиспользованные игровые товары. Данные, которые необходимо сохранить по закону или для разрешения споров и предотвращения мошенничества, могут храниться в необходимых пределах. Удаление игры с устройства само по себе не удаляет серверный профиль. Для удаления локальных данных можно очистить данные приложения в настройках Android.</p>
+<h2>5. Data retention and deletion</h2>
+<p>Profile data is retained for as long as necessary to operate the profile, preserve progress and fulfill related obligations. Purchase and security information may be retained longer if necessary to comply with law, resolve disputes or prevent fraud. Technical logs and analytics are retained in accordance with the relevant services’ retention periods and the need for their use.</p>
+<p class="note"><strong>How to request deletion of your game profile and associated data:</strong> email <a href="mailto:semantica.dev@gmail.com?subject=WordBattle%20%E2%80%94%20data%20deletion">semantica.dev@gmail.com</a> with the subject “WordBattle — data deletion”. Include your game profile identifier (Cloud ID) if known. We may ask for additional information to verify that the profile belongs to you. Do not send passwords or bank details.</p>
+<p>The developer handles requests after verifying profile ownership. Deletion may result in loss of progress, inventory and unused in-game items. Data that must be retained for legal obligations, dispute resolution or fraud prevention may be kept to the extent necessary. Uninstalling the game does not itself delete the server profile. To remove local data, you can clear the app’s data in Android settings.</p>
 
-<h2>6. Ваши права и контакты</h2>
-<p>В зависимости от применимого законодательства вы можете запросить доступ к данным, их исправление или удаление, ограничение обработки, перенос данных, возразить против обработки или отозвать согласие и обратиться в компетентный надзорный орган. Для запросов о конфиденциальности обращайтесь на <a href="mailto:semantica.dev@gmail.com" target="_blank" rel="noopener noreferrer">semantica.dev@gmail.com</a>.</p>
-<p>Политика может обновляться при изменении игры или способов обработки данных. Актуальная версия всегда публикуется на этой странице.</p>
+<h2>6. Your rights and contact information</h2>
+<p>Depending on applicable law, you may request access to, correction or deletion of your data, restriction of processing or data portability, object to processing, withdraw consent and contact a competent supervisory authority. For privacy-related requests, contact <a href="mailto:semantica.dev@gmail.com" target="_blank" rel="noopener noreferrer">semantica.dev@gmail.com</a>.</p>
+<p>This policy may be updated when the game or data processing practices change. The current version is published on this page.</p>
 </section>
 
 <hr>
@@ -135,40 +174,66 @@
 
 <hr>
 
-<section lang="en">
-<h1>Privacy Policy — WordBattle</h1>
-<p class="lang">Language: English (en) · Updated: December 30, 2026</p>
+<section lang="ru">
+<h1>Политика конфиденциальности — WordBattle</h1>
+<p class="lang">Language: Russian (ru) · Обновлено: 30 декабря 2026 г.</p>
 
-<h2>1. Who processes data</h2>
-<p>This policy applies to <strong>WordBattle: Game of Words</strong> (Android, com.finmagnat.wordlet). The developer responsible for the game's data processing is semantica, whose contact details are listed on <a href="https://play.google.com/store/apps/details?id=com.finmagnat.wordlet" target="_blank" rel="noopener noreferrer">Google Play</a>. You can contact the developer at <a href="mailto:semantica.dev@gmail.com" target="_blank" rel="noopener noreferrer">semantica.dev@gmail.com</a>.</p>
+<h2>1. Кто обрабатывает данные</h2>
+<p>Настоящая политика относится к игре <strong>WordBattle: Game of Words</strong> (Android, com.finmagnat.wordlet). За обработку данных игры отвечает разработчик semantica, контактные сведения которого указаны в <a href="https://play.google.com/store/apps/details?id=com.finmagnat.wordlet" target="_blank" rel="noopener noreferrer">Google Play</a>. Связаться с разработчиком можно по адресу <a href="mailto:semantica.dev@gmail.com" target="_blank" rel="noopener noreferrer">semantica.dev@gmail.com</a>.</p>
 
-<h2>2. What data we process and why</h2>
+<h2>2. Какие данные мы обрабатываем и зачем</h2>
 <ul>
-    <li><strong>Game profile and progress.</strong> When launched, the game automatically creates or restores a profile in Microsoft PlayFab using a device identifier. Profile identifiers, display name, login information, inventory, rewards and game progress data are used to operate the game. No password or email address is required for ordinary sign-in.</li>
-    <li><strong>Technical data.</strong> Game services may receive IP addresses, approximate location derived from them, device and operating system information, game version, events and errors for operation, security and diagnostics.</li>
-    <li><strong>Analytics.</strong> GameAnalytics receives player and session identifiers (including the game profile identifier), launch, navigation, gameplay, booster, shop, advertising and error events to assess stability and improve the game.</li>
-    <li><strong>Word suggestions and support.</strong> When you submit a dictionary suggestion, we process the word, language and reason. When you contact support, we process information you provide, including your email address and game profile identifier if supplied.</li>
-    <li><strong>Purchases.</strong> Google Play processes payments. The game and its server receive product, transaction, price, currency and purchase-token information to verify payments, deliver items and prevent duplicate grants. The game does not receive bank card details.</li>
+    <li><strong>Игровой профиль и прогресс.</strong> При запуске игра автоматически создаёт или восстанавливает профиль в Microsoft PlayFab с помощью идентификатора устройства. Для работы игры используются идентификаторы профиля, отображаемое имя, сведения о входах, инвентарь, награды и данные игрового прогресса. Пароль и адрес электронной почты для обычного входа не требуются.</li>
+    <li><strong>Технические данные.</strong> Сервисы игры могут получать IP-адрес, приблизительное местоположение на его основе, сведения об устройстве, ОС, версии игры, событиях и ошибках для обеспечения работы, безопасности и диагностики.</li>
+    <li><strong>Аналитика.</strong> GameAnalytics получает идентификаторы игрока и сессии (в том числе игровой идентификатор), сведения о запуске, навигации, игровом процессе, бустерах, магазине, рекламе и ошибках. Это помогает оценивать стабильность и улучшать игру.</li>
+    <li><strong>Предложения слов и обращения.</strong> При отправке предложений для словаря обрабатываются слово, язык и причина обращения; при обращении в поддержку — сообщённые пользователем сведения, включая адрес электронной почты и игровой идентификатор, если он предоставлен.</li>
+    <li><strong>Покупки.</strong> Google Play обрабатывает оплату. Игра и её сервер получают данные о товаре, транзакции, цене, валюте и токене покупки для проверки платежа, выдачи товаров и предотвращения повторных начислений. Данные банковских карт игра не получает.</li>
 </ul>
 
-<h2>3. Advertising</h2>
-<p>The game uses Google AdMob for rewarded and interstitial advertising. The availability of each format depends on game settings. The advertising SDK may process advertising and other device identifiers, IP addresses, approximate location, user interactions and diagnostic data to deliver ads, measure their effectiveness and prevent invalid traffic. Ads may be personalized or non-personalized depending on applicable rules and user choices.</p>
-<p>Where consent is required in your region, it must be obtained before the relevant advertising-related data processing. If an advertising privacy options form is available in the game, you can change your choices there. You can also manage your advertising identifier in Android settings; this does not necessarily stop all processing by the advertising service.</p>
-<p>Learn more: <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">Google AdMob</a>.</p>
+<h2>3. Реклама</h2>
+<p>Игра использует Google AdMob для вознаграждаемой и межстраничной рекламы. Доступность форматов зависит от настроек игры. Рекламный SDK может обрабатывать рекламный и другие идентификаторы устройства, IP-адрес, приблизительное местоположение, действия пользователя и диагностические данные для показа рекламы, измерения её эффективности и предотвращения недействительного трафика. Реклама может быть персонализированной или неперсонализированной в зависимости от применимых правил и выбора пользователя.</p>
+<p>Если в вашем регионе требуется согласие, оно должно быть получено до соответствующей рекламной обработки. Если в игре доступна форма настроек конфиденциальности рекламы, вы можете изменить в ней свой выбор. В настройках Android также можно управлять рекламным идентификатором; это не обязательно прекращает всю обработку данных рекламным сервисом.</p>
+<p>Подробнее: <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">Google AdMob</a>.</p>
 
-<h2>4. Data recipients and grounds for processing</h2>
-<p>Data is shared with service providers to operate the game: Microsoft PlayFab (game profile and server), GameAnalytics (analytics), Google AdMob (advertising), and Google Play (purchases and transaction verification). Data may be processed outside your country, subject to applicable international data transfer requirements. Provider policies: <a href="https://privacy.microsoft.com/privacystatement" target="_blank" rel="noopener noreferrer">Microsoft</a>, <a href="https://www.gameanalytics.com/trust/privacy-faq" target="_blank" rel="noopener noreferrer">GameAnalytics</a>, <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google</a>.</p>
-<p>Depending on applicable law, we process data to provide the game and purchases, maintain security and improve the game, meet legal obligations, and on the basis of consent where required. Consent to advertising is not a condition of access to core gameplay.</p>
+<h2>4. Получатели данных и основания обработки</h2>
+<p>Для работы игры данные передаются поставщикам услуг: Microsoft PlayFab (игровой профиль и сервер), GameAnalytics (аналитика), Google AdMob (реклама) и Google Play (покупки и проверка транзакций). Данные могут обрабатываться за пределами страны пользователя в соответствии с применимыми требованиями к международной передаче данных. Политики поставщиков: <a href="https://privacy.microsoft.com/privacystatement" target="_blank" rel="noopener noreferrer">Microsoft</a>, <a href="https://www.gameanalytics.com/trust/privacy-faq" target="_blank" rel="noopener noreferrer">GameAnalytics</a>, <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google</a>.</p>
+<p>В зависимости от применимого законодательства мы обрабатываем данные для предоставления игры и покупок, обеспечения безопасности и улучшения работы игры, исполнения юридических обязанностей, а также на основании согласия, если оно требуется. Предоставление согласия на рекламу не является условием доступа к основному игровому процессу.</p>
 
-<h2>5. Data retention and deletion</h2>
-<p>Profile data is retained for as long as necessary to operate the profile, preserve progress and fulfill related obligations. Purchase and security information may be retained longer if necessary to comply with law, resolve disputes or prevent fraud. Technical logs and analytics are retained in accordance with the relevant services’ retention periods and the need for their use.</p>
-<p class="note"><strong>How to request deletion of your game profile and associated data:</strong> email <a href="mailto:semantica.dev@gmail.com?subject=WordBattle%20%E2%80%94%20data%20deletion">semantica.dev@gmail.com</a> with the subject “WordBattle — data deletion”. Include your game profile identifier (Cloud ID) if known. We may ask for additional information to verify that the profile belongs to you. Do not send passwords or bank details.</p>
-<p>The developer handles requests after verifying profile ownership. Deletion may result in loss of progress, inventory and unused in-game items. Data that must be retained for legal obligations, dispute resolution or fraud prevention may be kept to the extent necessary. Uninstalling the game does not itself delete the server profile. To remove local data, you can clear the app’s data in Android settings.</p>
+<h2>5. Хранение и удаление данных</h2>
+<p>Данные профиля сохраняются, пока они необходимы для работы профиля, сохранения прогресса и исполнения связанных обязательств. Сведения о покупках и безопасности могут сохраняться дольше, если это необходимо для исполнения закона, разрешения споров или предотвращения мошенничества. Технические журналы и аналитика хранятся в пределах сроков соответствующих сервисов и необходимости их использования.</p>
+<p class="note"><strong>Как запросить удаление игрового профиля и связанных данных:</strong> отправьте письмо на <a href="mailto:semantica.dev@gmail.com?subject=WordBattle%20%E2%80%94%20%D1%83%D0%B4%D0%B0%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5%20%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85">semantica.dev@gmail.com</a> с темой «WordBattle — удаление данных». Укажите игровой идентификатор (Cloud ID), если он вам известен. Мы можем запросить дополнительные сведения для подтверждения, что профиль принадлежит вам. Не отправляйте пароли и банковские реквизиты.</p>
+<p>Запрос обрабатывается разработчиком после проверки принадлежности профиля. При удалении вы можете потерять прогресс, инвентарь и неиспользованные игровые товары. Данные, которые необходимо сохранить по закону или для разрешения споров и предотвращения мошенничества, могут храниться в необходимых пределах. Удаление игры с устройства само по себе не удаляет серверный профиль. Для удаления локальных данных можно очистить данные приложения в настройках Android.</p>
 
-<h2>6. Your rights and contact information</h2>
-<p>Depending on applicable law, you may request access to, correction or deletion of your data, restriction of processing or data portability, object to processing, withdraw consent and contact a competent supervisory authority. For privacy-related requests, contact <a href="mailto:semantica.dev@gmail.com" target="_blank" rel="noopener noreferrer">semantica.dev@gmail.com</a>.</p>
-<p>This policy may be updated when the game or data processing practices change. The current version is published on this page.</p>
+<h2>6. Ваши права и контакты</h2>
+<p>В зависимости от применимого законодательства вы можете запросить доступ к данным, их исправление или удаление, ограничение обработки, перенос данных, возразить против обработки или отозвать согласие и обратиться в компетентный надзорный орган. Для запросов о конфиденциальности обращайтесь на <a href="mailto:semantica.dev@gmail.com" target="_blank" rel="noopener noreferrer">semantica.dev@gmail.com</a>.</p>
+<p>Политика может обновляться при изменении игры или способов обработки данных. Актуальная версия всегда публикуется на этой странице.</p>
 </section>
+
 </div>
+<script>
+    (function () {
+        const switcher = document.querySelector('.language-switcher');
+        const buttons = switcher.querySelectorAll('button[data-language]');
+        const sections = document.querySelectorAll('.container > section[lang]');
+        const separators = document.querySelectorAll('.container > hr');
+
+        function selectLanguage(language) {
+            sections.forEach(section => {
+                section.hidden = section.lang !== language;
+            });
+            buttons.forEach(button => {
+                button.setAttribute('aria-pressed', String(button.dataset.language === language));
+            });
+            separators.forEach(separator => { separator.hidden = true; });
+            document.documentElement.lang = language;
+        }
+
+        buttons.forEach(button => {
+            button.addEventListener('click', () => selectLanguage(button.dataset.language));
+        });
+        selectLanguage('en');
+        switcher.hidden = false;
+    }());
+</script>
 </body>
 </html>
